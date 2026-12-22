@@ -8,7 +8,7 @@ type Base struct {
 }
 
 func (b Base) Label() string {
-	return fmt.Sprintf(" %d is created by %s", b.ID, b.CreatedBy)
+	return fmt.Sprintf(" #%d is created by %s", b.ID, b.CreatedBy)
 }
 
 type User struct {
@@ -22,7 +22,7 @@ type Order struct {
 }
 
 func (o Order) Label() string {
-	return fmt.Sprintf("Order %d Total %.2f", o.ID, o.Total)
+	return fmt.Sprintf("Order #%d Total=%.2f", o.ID, o.Total)
 }
 
 type Labeler interface {
